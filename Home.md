@@ -6,3 +6,7 @@ Sovelluksen suunnittelua ja testausta varten on hankittu Zebex Z-3100 viivakoodi
 
 ## RFID-lukijan ohjelmointi
 Käyttäjän tunnistuksessa käytettävien RFID-korttien testaamista varten hankittiin Vellemanin testaussarja, jonka tukisivuilta voi ladata tuotteeseen ja sen ohjelmointiin liittyvät [manuaalit](https://www.velleman.eu/support/downloads/?code=K8019)
+
+## Tietoa viivakoodeista
+Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyneemmän virheenkorjauksen. [3/9 koodin Wikipediasivulla](https://en.wikipedia.org/wiki/Code_39) on kuvattu koodin rakenne ja virheenkorjaus. [Koodi 128:n Wikipedia artiikelissa ](https://en.wikipedia.org/wiki/Code_128) on puolestaan kuvattu hieman kehittyneempi menetelmä koodata aakkosnumeerista tietoa viivakoodiksi.
+
