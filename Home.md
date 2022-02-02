@@ -5,13 +5,13 @@ Tälle sivulle on koottu erilaisia linkkejä ja aineistoja, joita tarvitaan sove
 Sovelluksen suunnittelua ja testausta varten on hankittu Zebex Z-3100 viivakoodilukijoita. Niitä voidaan ohjelmoida käyttämään erilaisia kieli- ja tiedonsiirtoasetuksia sekä viivakoodien ominaisuuksia. Ohjelmointiopas löytyy [valmistajan tukisivulta](https://www.zebex.com/en/support/download/?tid=0&pid=10). Ohjelmointiopas on myös tallennettu tämän repositorion **docs**-hakemistoon.
 
 ## RFID-lukijan ohjelmointi
-Käyttäjän tunnistuksessa käytettävien RFID-korttien testaamista varten hankittiin Vellemanin testaussarja, jonka tukisivuilta voi ladata tuotteeseen ja sen ohjelmointiin liittyvät [manuaalit](https://www.velleman.eu/support/downloads/?code=K8019).
+RFID (Radio Frequency Identification) on teknologia, jonka avulla voidaan lukea langattomasti pieniä yksilöllisellä tunnisteella varustettuja muistipiirejä. Piirit saavat tarvitsemansa viraan lukulaitteen lähettämistä radioaalloista. Muistien tietoja voidaan tarvittaessa myös muuttaa, tiedot voidaan slata tai tietojen muuttaminen voidaan estää. Käyttäjän tunnistuksessa käytettävien RFID-korttien testaamista varten hankittiin Vellemanin testaussarja, jonka tukisivuilta voi ladata tuotteeseen ja sen ohjelmointiin liittyvät [manuaalit](https://www.velleman.eu/support/downloads/?code=K8019).
 
 ## Tietoa viivakoodeista
 Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyneemmän virheenkorjauksen. [3/9 koodin Wikipediasivulla](https://en.wikipedia.org/wiki/Code_39) on kuvattu koodin rakenne ja virheenkorjaus. [Koodi 128:n Wikipedia artiikelissa ](https://en.wikipedia.org/wiki/Code_128) on puolestaan kuvattu hieman kehittyneempi menetelmä koodata aakkosnumeerista tietoa viivakoodiksi.
 
 ## Tietoa etäluettavista Mifare-tunnisteista
-Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lisätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE).
+Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun (Near Field Communication) avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lisätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE).
 
 ## NFC-ohjelmointi
 Keskitason ja sitä kalliimmissa Android-laitteissa on NFC-siru. Johdatus sirua hyödyntävien sovellusten ohjelmointiin löytyy [Android-kehittäjien sivustosta](https://developer.android.com/guide/topics/connectivity/nfc/nfc). Android puhelimen Chrome-selain tukee myös NFC:n käyttöä web-sovelluksesta käsin. [web.dev blokista](https://web.dev/nfc/) löytyy aiheeseen johdatteleva artikkeli.
