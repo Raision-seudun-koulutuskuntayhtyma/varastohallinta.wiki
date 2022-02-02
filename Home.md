@@ -10,3 +10,5 @@ Käyttäjän tunnistuksessa käytettävien RFID-korttien testaamista varten hank
 ## Tietoa viivakoodeista
 Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyneemmän virheenkorjauksen. [3/9 koodin Wikipediasivulla](https://en.wikipedia.org/wiki/Code_39) on kuvattu koodin rakenne ja virheenkorjaus. [Koodi 128:n Wikipedia artiikelissa ](https://en.wikipedia.org/wiki/Code_128) on puolestaan kuvattu hieman kehittyneempi menetelmä koodata aakkosnumeerista tietoa viivakoodiksi.
 
+## Tietoa Mifare-etäluettavista tunnisteista
+Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lsiätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE)
