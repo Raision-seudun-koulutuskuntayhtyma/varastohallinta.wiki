@@ -12,3 +12,6 @@ Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyn
 
 ## Tietoa etäluettavista Mifare-tunnisteista
 Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lisätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE).
+
+## NFC-ohjelmointi
+Keskitason ja sitä kalliimmissa Android-laitteissa on NFC-siru. Johdatus sirua hyödyntävien sovellusten ohjelmointiin löytyy [Android-kehittäjien sivustosta](https://developer.android.com/guide/topics/connectivity/nfc/nfc). Android puhelimen Chrome-selain tukee myös NFC:n käyttöä web-sovelluksesta käsin. [web.dev blokista](https://web.dev/nfc/) löytyy aiheeseen johdatteleva artikkeli.
