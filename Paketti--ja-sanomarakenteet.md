@@ -6,4 +6,16 @@ Yksinkertaisin rakenne on vakiomittainen sanoma. Siinä on aina tietty määrä 
 
 ![Vakiomittainen sanoma](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/Vakiomittainen.png)
 
+## Alku- ja loppumerkillä rajoitettu sanoma
+Sanoman alussa on sovittu alkumerkki, yleensä jokin erikoismerkki. Sanoman viimeisenä merkkinä toinen sovittu merkki. Joissakin tapauksissa käytetään samaa erikoismerkkiä sekä alku- että loppumerkkinä.
+
+![Alku- ja loppumerkeillä varustettu sanoma](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/AlkuJaLoppumerkki.png)
+
+## Otsikoitu sanoma
+Useita eri tietoja sisältävä sanoma luodaan usein käyttämällä otsikko-data-rakennetta (header-data). Jos otsikon jälkeen tulevan tiedon pituus on etukäteen tiedossa ei tarvita erillistä pituustietoa. Esim. kyseessä on vaikkapa 32 bittinen kokonaisluku, silloin ei tarvitse erikseen kertoa datan pituutta. Jos taas tieto on esim. merkkijono Etunimi, pituus ilmoitetaan otsikon jälkeen: Etunimi 4 Mari. Etunimi on otsikko, 4 on merkkijonon pituus, ja varsinainen data on "Mari"
+
+![Otsikko ja data -rakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/OtsikkoJaData.png)
+
+
+
 
