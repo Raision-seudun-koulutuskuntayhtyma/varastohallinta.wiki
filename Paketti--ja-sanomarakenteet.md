@@ -21,5 +21,8 @@ Sanoma voi vioittua siirrettäessä. Tästä käytetään yleisesti termiä korr
 
 ![Tarkiste](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/Tarkiste.png)
 
+## Kapselointi
+Sanoman sisälle voi sijoittaa toisen sanoman. Tätä kutsutaan kapseloinniksi (Encapsulation). Esimerkiksi lähiverkon sanoma, jota kutsutaan Ethernet-kehykseksi (frame), kuljettaa sisällään IP-pakettia (tarkkaan ottaen IP-tietosähke eli datagrammi engl. datagram). Tämä puolestaan pitää sisällään TCP-paketin, jota kutsutaan segmentiksi (segment). Kullekin tasolle kirjoitetaan oma ohjelma, joka saa tutkia vain siihen tasoon kuuluvia otsakkeita ja dataa. 
 
+![Kapselointi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/Kapselointi.png)
 
