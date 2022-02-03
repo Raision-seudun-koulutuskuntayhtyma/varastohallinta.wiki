@@ -15,3 +15,6 @@ Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voida
 
 ## NFC-ohjelmointi
 Keskitason ja sitä kalliimmissa Android-laitteissa on NFC-siru. Johdatus sirua hyödyntävien sovellusten ohjelmointiin löytyy [Android-kehittäjien sivustosta](https://developer.android.com/guide/topics/connectivity/nfc/nfc). Android puhelimen Chrome-selain tukee myös NFC:n käyttöä web-sovelluksesta käsin. [web.dev blokista](https://web.dev/nfc/) löytyy aiheeseen johdatteleva artikkeli.
+
+## Ohjeet kännykän näytön jakamiseen
+[Android-puhelimen näytön jakaminen](https://paper.dropbox.com/doc/Android-laitteen-nayton-peilaus-PC-koneeseen--BbNiNT7LIFoATSF2P4sZJO09AQ-zuBHumKhDtZwLO3re0Z9o)
