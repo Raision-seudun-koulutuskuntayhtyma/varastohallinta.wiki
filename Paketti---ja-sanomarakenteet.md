@@ -67,7 +67,7 @@ print(siivottava_merkkijono.lstrip()) # Poistetaan väli vasemmalta puolelta
 print(siivottava_merkkijono.rstrip()) # Poistetaan väli oikealta puolelta
 
 # Numeeroinen tieto muutetaan merkkijonoksi str-funktion avulla ja takaisin numeeriseen muotoon float- tai int-funktiolla
-numero_merkkijono = str(123) # Liukuluku -> merkkijono
+numero_merkkijono = str(123) # Luku -> merkkijono
 liukuluku = float(numero_merkkijono) # Merkkijono -> liukuluku
 kokonaisluku = int(numero_merkkijono) # Merkkijono -> kokonaisluku
 print(numero_merkkijono, 'on liukulukuna', liukuluku,  'ja kokonaislukuna se on', kokonaisluku)
