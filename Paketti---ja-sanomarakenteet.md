@@ -40,7 +40,7 @@ print(pituus)
 # Merkkijonsta voidaan lukea yksittäisiä merkkejä indeksin avulla. Se alkaa aina 0:sta
 print('kolmas kirjain on', teksti[3-1])
 
-# Merkki voidaan tuottaa myös merkistön Unicode-koodin avulla
+# Merkki voidaan tuottaa myös merkistön ASCII- tai Unicode-koodin avulla
 print(chr(44))
 
 # Merkin ASCII-koodiston mukaisen numeroarvon selvittämien
