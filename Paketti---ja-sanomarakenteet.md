@@ -27,7 +27,7 @@ Sanoman sisälle voi sijoittaa toisen sanoman. Tätä kutsutaan kapseloinniksi (
 ![Kapselointi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/Kapselointi.png)
 
 ## Merkkijonosanomat
-Sanoma voi olla binäärinen (binary string) tai esim. heksadesimaaliluvuiksi koodattu (bin-hex coded) jolloin sanoman eri osissa ns. kentissä (field) voi olla eri tietotyyppien dataa. Usein päästään helpommalla kun kaikki tiedot muutetaan merkkijonoiksi (character string). Seuraavassa koodikatkelmassa on keskeisiä merkkijonojen käsittelyssä käytettäviä komentoja:
+Sanoma voi olla binäärinen (binary string) tai esim. heksadesimaaliluvuiksi koodattu (bin-hex coded), jolloin sanoman eri osissa eli ns. kentissä (field) voi olla eri tietotyyppien dataa. Usein päästään helpommalla kun kaikki tiedot muutetaan merkkijonoiksi (character string). Seuraavassa koodikatkelmassa on keskeisiä merkkijonojen käsittelyssä käytettäviä komentoja:
 
 ```python
 # Luodaan merkkijonomuuttuja ja sijoitetaan sen arvoksi Hippopotamus
@@ -65,6 +65,12 @@ siivottava_merkkijono = ' Kauhea lumisade '
 print(siivottava_merkkijono)
 print(siivottava_merkkijono.lstrip()) # Poistetaan väli vasemmalta puolelta
 print(siivottava_merkkijono.rstrip()) # Poistetaan väli oikealta puolelta
+
+# Numeeroinen tieto muutetaan merkkijonoksi str-funktion avulla ja takaisin numeeriseen muotoon float- tai int-funktiolla
+numero_merkkijono = str(123) # Liukuluku -> merkkijono
+liukuluku = float(numero_merkkijono) # Merkkijono -> liukuluku
+kokonaisluku = int(numero_merkkijono) # Merkkijono -> kokonaisluku
+print(numero_merkkijono, 'on liukulukuna', liukuluku,  'ja kokonaislukuna se on', kokonaisluku)
 
 ```
 
