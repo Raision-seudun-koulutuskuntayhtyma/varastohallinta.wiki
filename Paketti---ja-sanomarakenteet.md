@@ -65,6 +65,7 @@ siivottava_merkkijono = ' Kauhea lumisade '
 print(siivottava_merkkijono)
 print(siivottava_merkkijono.lstrip()) # Poistetaan väli vasemmalta puolelta
 print(siivottava_merkkijono.rstrip()) # Poistetaan väli oikealta puolelta
+print(siivottava_merkkijono.strip()) # Poistetaan välit molemmista päistä
 
 # Numeeroinen tieto muutetaan merkkijonoksi str-funktion avulla ja takaisin numeeriseen muotoon float- tai int-funktiolla
 numero_merkkijono = str(123) # Luku -> merkkijono
