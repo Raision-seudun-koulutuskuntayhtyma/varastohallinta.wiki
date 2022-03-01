@@ -28,5 +28,5 @@ Sovelluskehityksen päähaara -> Development
 
 Alihaarat -> Development - komponentti
 
-Kaikkiin alihaaroihin luodaan lyhyt `md`-tiedosto, jossa kerrotaan, mitä haara pitää sisällään. Kun se siirretään versionhallintaan `Commit`-komennolla, saadaan luotua haara ennen kuin siihen ruvetaan tallentamaan ohjelmakoodia. MD-tiedostossa voi olla myös tietoja tekijöistä tai projektinhallintaan liittyviä tietoja. 
+Kaikkiin alihaaroihin luodaan lyhyt `md`-tiedosto, jossa kerrotaan, mitä haara pitää sisällään. Kun se siirretään versionhallintaan `Commit`-komennolla, saadaan luotua haara ennen kuin siihen ruvetaan tallentamaan ohjelmakoodia. MD-tiedostossa voi olla myös tietoja tekijöistä tai projektinhallintaan liittyviä tietoja. Python-koodi moduleittain ja niihin liittyvät testauskoodi omina moduleinaan. Funktioista ja luokista kuvaukset projektin Wiki-sivuille. Muista kommentoida ja käyttää Docstring-työkalua!
 
