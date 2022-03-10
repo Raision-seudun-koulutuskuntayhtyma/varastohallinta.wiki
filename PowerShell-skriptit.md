@@ -1,0 +1,62 @@
+# Hakemistopalvelimen hyödyntäminen
+
+Varastohallintasovellukseen tarvittavat opiskelijoiden ja opettajien tiedot saadaan hakemistopalvelimelta (ActiveDirectory). Käyttäjätietojen siirtoon käytetään Powershell-skriptejä. Seuraavissa esimerkeissä on kuvattu perustoiminnot, kuten käyttäjätietietojen lukeminen, käyttäjien luominen ja poistaminen.
+
+## Käyttäjätietojen lukeminen
+Seuraavassa skriptissä dokumentoidaan kaikki käyttäjät `csv`-tiedostoon, jota voidaan hyödyntää eri tietokannanhallintajärjestelmissä tai taulukkolaskentaohjelmissa, kuten Excelissä.
+
+```PowerShell
+# A SCRIPT FOR DOCUMENTTING AD USER ACCOUNTS
+
+# Read account innformation into variable
+$UserAccounts = Get-ADUser -Filter *
+
+$UserAccounts | Export-Csv -Delimiter ";"  -Encoding Unicode `
+-Path C:\Users\mika.vainio.adm\Documents\DokumentoidutKäyttäjät.csv
+
+
+```
+
+## Käyttäjien luominen
+Käyttäjiä voidaan luoda oikealla tavalla muodostetuista `csv`-tiedostoista. [Esimerkin CSV-tiedosto](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/ADK%C3%A4ytt%C3%A4j%C3%A4tExcel.xlsx) on repositorion koodisivulla. `Excel`-työkirjan yksittäinen laskentataulukko tallennetaan `csv`-muotoon ja sen jälkeen sitä voidaan käyttää Powershell-skripitssä. Suomalaisia maa-asetuksia käytettäessä erottimena on `;`. Komentorivillä ja graafisessa käyttöliittymässä on käytössä eri merkkilajit. Tämä pitää muistaa import- ja export-komentoja käytettäessä.
+
+```PowerShell
+# A SCRIPT FOR CREATING USER ACCOUNTS FROM CSV FILE
+
+# Ask for CSV filename
+$CSVPath = Read-Host -Prompt "Anna CSV-tiedoston polku ja nimi"
+
+# Variable for CSV data
+$CSVData = Import-Csv -Path $CSVPath -Delimiter ";" `
+-Encoding Default
+
+# Ask for the first password
+$PlainTextPw = Read-Host -Prompt "Mikä on käyttäjän ensimmäinen salasana?"
+
+# Encrypt the first password
+$Password = ConvertTo-SecureString -String $PlainTextPw -AsPlainText -Force
+
+$CSVData | New-ADUser -AccountPassword $Password -Enabled 1 -PasswordNeverExpires 1 -ChangePasswordAtLogon 0
+```
+
+## Käyttäjien poistaminen
+
+Testien helpottamiseksi teimme myös skriptin, jolla luodut testikäyttäjät voidaan poistaa `csv`-tiedoston avulla:
+
+```Powershell
+# SCRIPT TO REMOVE USERS FROM AD BY CSV FILE
+# The CSV file contains single column named Identity. Row values are SAM Account Names
+
+# Ask CSV filename
+$CsvPath = Read-Host -Prompt "Anna tiedostopolku CSV-tiedostoon"
+
+# Import CSV File 
+$CSVFile = Import-Csv -Path $CsvPath -Delimiter ";" -Encoding Default
+
+# Loop each item in CSV File and remove user without confirmation
+foreach($Item in $CSVFile)
+{
+   Remove-ADUser -Identity $Item.Identity -Confirm:0
+}
+
+```
