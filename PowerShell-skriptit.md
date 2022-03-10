@@ -6,9 +6,9 @@ Varastohallintasovellukseen tarvittavat opiskelijoiden ja opettajien tiedot saad
 Seuraavassa skriptissä dokumentoidaan kaikki käyttäjät `csv`-tiedostoon, jota voidaan hyödyntää eri tietokannanhallintajärjestelmissä tai taulukkolaskentaohjelmissa, kuten Excelissä.
 
 ```PowerShell
-# A SCRIPT FOR DOCUMENTTING AD USER ACCOUNTS
+# A SCRIPT FOR DOCUMENTING AD USER ACCOUNTS
 
-# Read account innformation into variable
+# Read account information into variable
 $UserAccounts = Get-ADUser -Filter *
 
 # Pipeline User Accounts to CSV Exporter commandlet
