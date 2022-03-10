@@ -11,6 +11,7 @@ Seuraavassa skriptissä dokumentoidaan kaikki käyttäjät `csv`-tiedostoon, jot
 # Read account innformation into variable
 $UserAccounts = Get-ADUser -Filter *
 
+# Pipeline User Accounts to CSV Exporter commandlet
 $UserAccounts | Export-Csv -Delimiter ";"  -Encoding Unicode `
 -Path C:\Users\mika.vainio.adm\Documents\DokumentoidutKäyttäjät.csv
 
@@ -36,6 +37,7 @@ $PlainTextPw = Read-Host -Prompt "Mikä on käyttäjän ensimmäinen salasana?"
 # Encrypt the first password
 $Password = ConvertTo-SecureString -String $PlainTextPw -AsPlainText -Force
 
+# Pipeline User Data to New-ADUser cmdlet and set password related parameters
 $CSVData | New-ADUser -AccountPassword $Password -Enabled 1 -PasswordNeverExpires 1 -ChangePasswordAtLogon 0
 ```
 
