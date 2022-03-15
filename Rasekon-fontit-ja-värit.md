@@ -1,6 +1,5 @@
 Rasekon uusi ilme 1.8.2020 alkaen
-​​
-Rasekon uusi graafinen ilme otetaan käyttöön 1.8.2020 alkaen asteittain. 
+
 
 Ydinviestit:
 * Osaamisen uusi taso
