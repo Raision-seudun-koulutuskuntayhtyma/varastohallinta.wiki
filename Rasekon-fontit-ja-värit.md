@@ -10,13 +10,13 @@ Ydinviestit:
 * Rakenna osaamiselle
 
 Fontit:
-Isoissa otsikoissa Kanit Black tai Kanit Extra​Bold, 16 pt tai isompi (punaisella, markkinoinnilliset asiakirjat) tai Nunito Sans Semibold, yleensä 16 pt (sinisellä, viralliset asia​kirjat)
+Isoissa otsikoissa Kanit Black tai `Kanit Extra​Bold`, 16 pt tai isompi (punaisella, markkinoinnilliset asiakirjat) tai `Nunito Sans Semibold`, yleensä 16 pt (sinisellä, viralliset asia​kirjat)
 
-Väliotsikoissa Nunito Sans Semibold (11 - ​12 pt), sinisellä virallisissa asiakirjoissa, punaisella tai sinisellä muissa asiakirjoissa
+Väliotsikoissa `Nunito Sans Semibold` (11 - ​12 pt), sinisellä virallisissa asiakirjoissa, punaisella tai sinisellä muissa asiakirjoissa
 
-Leipätekstissä Nunito Sans tai Nunito Sans Light ( 10​ - 11 pt), yleensä mustalla
+Leipätekstissä `Nunito Sans` tai `Nunito Sans Light` ( 10​ - 11 pt), yleensä mustalla
 
-Korostusfonttina hyvin pienissä määrin voidaan käyttää Caveat Brush -fonttia (väh. 12 pt)​, millä tahansa virallisista väreistä ​​
+Korostusfonttina hyvin pienissä määrin voidaan käyttää `Caveat Brush` -fonttia (väh. 12 pt)​, millä tahansa virallisista väreistä ​​
 
 ![Rasekon värit](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/Varit_intraan.jpg)
 
