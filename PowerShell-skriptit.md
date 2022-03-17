@@ -62,3 +62,41 @@ foreach($Item in $CSVFile)
 }
 
 ```
+
+## Esimerkki komentosovelmaksi tallennetusta skriptistä
+```Powershell
+# COMMANDLET FOR DOCUMENTING STUDENT DATA FROM AD
+
+# Outter function for commandlet parameters -> Definition function
+function Get-StudentInfo
+{
+
+    [CmdletBinding()] # Extended Parameter Directive
+    param
+    (
+        [Parameter(Mandatory=1, ValueFromPipeline=1, ValueFromPipelineByPropertyName=1)]
+        [String]$Path
+    )
+
+    BEGIN
+    {
+        function ReadFromAD # Inner function -> Worker function
+        {
+            param([string]$Path)
+            $StudentData = Get-ADUser -Filter * # Read User Accounts from AD
+            $StudentData | Export-Csv -Path $Path -Encoding Unicode -Delimiter ";" 
+
+        }
+    }
+
+    PROCESS
+    {
+        ReadFromAD -Path $Path  #Execute the Worker
+    }
+
+    END
+    {
+        Write-Warning "Student Information has been saved to $Path"
+    }
+}
+```
