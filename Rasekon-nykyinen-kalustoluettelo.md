@@ -15,6 +15,10 @@ Tässä kuvaruutukopio. Primuksessa on vielä paljon enemmänkin täytettäviä 
 
  ![Primuksen kalustoluettelo](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/PrimusKalusto.PNG)
 
+_Kun opettaja saa laskun hyväksyttäväksi, se näyttää seuraavalta:_
+
+![Laskuntarkistusohjelman ikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/ProEconomicaLasku.PNG)
+
 Primuksen kalustoluettelossa täytyy olla jatkossakin ICT:n koneet, koska Hennamarilta varmistin, että koneiden lainausprosessi on Wilmassa, ja kytköksissä Primuksen kalustoluetteloon.
 Tämä ei ole mikään ongelma, koska Miika Laaksonen on huolehtinut näiden koneiden laittamisesta Primukseen, ja Minna Forssé muiden koneiden eli nyt voidaan miettiä, miten Minnan työ voitaisiin jossain vaiheessa poistaa ja siltä osin kalusto olisi vain uudessa varasto-ohjelmassa.
 
