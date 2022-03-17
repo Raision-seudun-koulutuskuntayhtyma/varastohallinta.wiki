@@ -36,3 +36,7 @@ Lisäväreinä pienissä määrin​
 `CMYK 0, 0, 0, 10  /  RGB 239, 239, 239  /  #efefef​`
 
 * Turkoosi `CMYK 65, 0, 26, 0   /  RGB 75, 188, 197  /  #4bbcc5`
+
+## Rasekon logot
+
+Rasekon logot löytyvät **Code**-välilehdeltä [Documents/Pictures-kansiosta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/tree/main/docs/pictures)
