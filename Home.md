@@ -10,6 +10,14 @@ RFID (Radio Frequency Identification) on teknologia, jonka avulla voidaan lukea 
 ## Tietoa viivakoodeista
 Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyneemmän virheenkorjauksen. [3/9 koodin Wikipedia-sivulla](https://en.wikipedia.org/wiki/Code_39) on kuvattu koodin rakenne ja virheenkorjaus. [Koodi 128:n Wikipedia-artikkelissa ](https://en.wikipedia.org/wiki/Code_128) on puolestaan kuvattu hieman kehittyneempi menetelmä koodata aakkosnumeerista tietoa viivakoodiksi.
 
+### Valmiita Python-kirjastoja viivakoodien luomiseen
+
+[Suomalainen kirjasto vuodelta 2014](https://pypi.org/project/viivakoodi/)
+
+[Tuoreempi kirjasto](https://pypi.org/project/python-barcode/)
+
+[Viivakoodiprojektiblogi](https://blog.jonasneubert.com/2019/01/23/barcode-generation-python/)
+
 ## Tietoa etäluettavista Mifare-tunnisteista
 Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun (Near Field Communication) avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lisätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE).
 
