@@ -9,7 +9,7 @@ Luetteloon ei merkitä:
 - rakennukseen kiinteästi kuuluvia koneita ja laitteita. 
 
 Luettelosta on käytävä ilmi mm. esineen nimike, kustannuspaikka, kappalemäärä, sijoituspaikka, hankintavuosi ja -hinta, hankintapaikka, laskun numero. 
-Eli nuo kirjatut asiat pitäisi näkyä myös varasto-ohjelmassa.
+Eli nuo kirjatut asiat pitäisi näkyä myös varasto-ohjelmassa. _Takuuaika olisi myös hyödyllinen tieto_
 
 Tässä kuvaruutukopio. Primuksessa on vielä paljon enemmänkin täytettäviä kohtia, mutta tässä esimerkissä on täytetty ne kohdat, jotka tarvitaan. Muut ovat siis turhia irtaimistoluettelon kannalta. 
 
