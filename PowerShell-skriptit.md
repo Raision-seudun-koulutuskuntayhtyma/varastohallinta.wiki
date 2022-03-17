@@ -100,3 +100,77 @@ function Get-StudentInfo
     }
 }
 ```
+
+Seuraavassa versiossa on määritelty luokka, jonka avulla opiskelijasta tallennetaan vain mimimitiedot:
+* Opiskelijanumero
+* Etunimi
+* Sukunimi
+* Vastuuopettajan nimi
+
+```Powershell
+# COMMANDLET FOR DOCUMENTING STUDENT DATA FROM AD
+
+# A class for minimimun student data
+class Student
+{
+    [string]$StudentID
+    [string]$FirstName
+    [string]$LastName
+    [string]$Teacher
+}
+
+# Outter function for commandlet parameters -> Definition function
+function Get-StudentInfo
+{
+
+    [CmdletBinding()] # Extended Parameter Directive
+    param
+    (
+        [Parameter(Mandatory=1, ValueFromPipeline=1, ValueFromPipelineByPropertyName=1)]
+        [String]$Path
+    )
+
+    BEGIN
+    {
+        function ReadFromAD # Inner function -> Worker function
+        {
+            param([string]$Path)
+
+            # An empty array for the results
+            $Results = @()
+
+            # Read User Accounts from Organizational Unit Opiskelijat at Domain Controller varasto.test
+            $StudentData = Get-ADUser -Filter * -SearchBase "OU=Opiskelijat, DC=varasto, DC=test"`
+            -SearchScope Subtree -Properties Manager
+
+            # Create a new object for every Student
+            foreach($Item in $StudentData)
+            {
+                $Result = [Student]::new()
+                $Result.StudentID = $Item.SamAccountName
+                $Result.FirstName = $Item.GivenName
+                $Result.LastName = $Item.Surname
+                $Result.Teacher = $Item.Manager
+
+                # Add result to an array
+                $Results = $Results + $Result 
+
+            }
+            
+            # Export results to the CSV File
+            $Results | Export-Csv -Path $Path -Encoding Unicode -Delimiter ";" 
+
+        }
+    }
+
+    PROCESS
+    {
+        ReadFromAD -Path $Path  #Execute the Worker
+    }
+
+    END
+    {
+        Write-Warning "Student Information has been saved to $Path"
+    }
+}
+```
