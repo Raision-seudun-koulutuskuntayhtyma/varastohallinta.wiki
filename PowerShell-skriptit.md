@@ -174,3 +174,11 @@ function Get-StudentInfo
     }
 }
 ```
+
+Tulosjoukko näyttää seuraavalta:
+
+```
+#TYPE Student
+"StudentID";"FirstName";"LastName";"Teacher"
+"olli.opiskelija";"Olli";"Opiskelija";"CN=Mika Vainio,CN=Users,DC=varasto,DC=test"
+```
