@@ -64,4 +64,30 @@ BEGIN
 END $$;
 
 ```
+Postgresql tukee versiosta 11 alkaen proseduuraja, joissa voi käyttää tapahtumankäsittelykomentoja. Niitä käyttäen voidaan luoda esim. seuraava proseduuri hoitamaan varastosiirtoja:
 
+```sql
+
+create procedure varastosiirto(
+	-- Variable declarations
+	lahdevarasto int,
+	kohdevarasto int,
+	tuote character varying,
+	maara real,
+	arkistotunnus uuid = uuid_generate_v4()
+)
+
+language sql
+as $$
+begin
+	-- Otetaan tuote lähdevarastosta
+    insert into varastotapahtuma (id, varasto, tuote, maara)
+	values (arkistotunnus, lahdevarasto, tuote, -1 * maara);
+	
+	-- Lisätään tuote kohdevarastoon
+    insert into varastotapahtuma (id, varasto, tuote, maara)
+	values (arkistotunnus, lahdevarasto, tuote, maara);
+	
+	commit;
+end;$$
+```
