@@ -46,6 +46,7 @@ Transaktion lisätiedot
 Seuraavassa koodikatkelmassa on esimekki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun
 
 ˋˋˋ sql
+
 -- VARASTOTAPHTUMAN LAINAUS KIRJAAMINEN VARASTOTAPAHTUMA-TAULUUN
 
 BEGIN;
