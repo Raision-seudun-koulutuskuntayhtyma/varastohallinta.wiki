@@ -45,19 +45,22 @@ Transaktion lisätiedot
 
 Seuraavassa koodikatkelmassa on esimekki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun
 
-ˋˋˋ sql
+``` sql
 
 -- VARASTOTAPHTUMAN LAINAUS KIRJAAMINEN VARASTOTAPAHTUMA-TAULUUN
 
 BEGIN;
 
+-- Luodaan muuttuja arkistointitunnusta (UUID) varten
+DECLARE arkistointitunnus UUID = uuid_generate_v4();
+
 -- Otetaan tavara KoTu:n työkaluvarastosta (varasto 4)
 INSERT INTO varastotapahtuma(id, varasto, tuote, maara)
-VALUES(12345, 4, 'TK2655A', -1);
+VALUES(arkistointitunnus, 4, 'TK2655A', -1);
 
 -- Pannaan tavara opiskelijan 360228 varastoon
 INSERT INTO varastotapahtuma(id, varasto, tuote, maara)
-VALUES(12345, 360228, 'TK2655A', 1);
+VALUES(arkistointitunnus, 360228, 'TK2655A', 1);
 
-ˋˋˋ
+```
 
