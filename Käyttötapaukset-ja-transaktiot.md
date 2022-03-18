@@ -59,3 +59,4 @@ INSERT INTO varastotapahtuma(id, varasto, tuote, maara)
 VALUES(12345, 360228, 'TK2655A', 1);
 
 ˋˋˋ
+
