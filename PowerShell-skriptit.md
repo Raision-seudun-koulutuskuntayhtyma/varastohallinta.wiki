@@ -182,3 +182,18 @@ Tulosjoukko näyttää seuraavalta:
 "StudentID";"FirstName";"LastName";"Teacher"
 "olli.opiskelija";"Olli";"Opiskelija";"CN=Mika Vainio,CN=Users,DC=varasto,DC=test"
 ```
+## Modulipolun lisääminen 
+
+Jos tiedostojen alle tehtyjä modulihakemistoja ei näy, kannattaa luoda C-asemalle kansio moduleita varten ja lisätä tämä kansio ympäristömuuttujaan `PSModulePath`:
+
+![image](https://user-images.githubusercontent.com/24242044/159002293-f0c3b574-7286-45b7-ba38-8a642463e77e.png)
+
+![image](https://user-images.githubusercontent.com/24242044/159001612-daca20f0-e00c-4040-a58e-3446bc2d7537.png)
+
+![image](https://user-images.githubusercontent.com/24242044/159001800-aa3a8352-39c0-43db-8491-5eb960a32987.png)
+
+Kuvien esimerkissä on luotu kansio `OmatModulit`, joka lisätään `PSModulePath`-ympäristömuuttujaan. Kullekin modulille luodaan kansio ja sen sisään tallennetaan oma moduli `psm1`-muodossa: 
+
+![image](https://user-images.githubusercontent.com/24242044/159002809-2c866d53-a297-4208-a3dc-d6c0e7609647.png)
+
+
