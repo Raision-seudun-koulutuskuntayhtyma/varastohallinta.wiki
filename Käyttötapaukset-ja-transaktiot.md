@@ -28,6 +28,8 @@ Varastokirjanpitoon liittyvät tapahtumat ovat aina kaksivaiheisia: jokaisessa v
 6. Käyttö: Käyttöön otetut tarvikkeet ja kemikaliotuotteet poistuvat varastosta tätä kauta
 7. Poistettu: Rikkoutuneet tai muusta syystä varastoista poistetut tavart kirjataan tähän varastoon
 
+![Käyttäjät ovat myös varastopaikkoja](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/ERUserIsClient.png)
+
 Kuhunkin em. varastoon voidaan tarvittaessa luoda hyllypaikkoja tavaroiden fyysisen sijainnin tallentamista varten. Työkalu- ja tarvikevarastoja voidaan tarvittaessa luoda osastokohtaisesti.
 
 Transaktion pakolliset tiedot:
@@ -44,7 +46,7 @@ Transaktion lisätiedot
 
 ## Esimerkki transaktiosta
 
-Seuraavassa koodikatkelmassa on esimekki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun
+Seuraavassa koodikatkelmassa on esimekki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun kun tietokantana on **PostgreSQL**
 
 ``` sql
 -- VARASTOTAPAHTUMAN LISÄÄMINEN 
@@ -92,3 +94,6 @@ begin
 	commit;
 end;$$
 ```
+Tietokanta voidaan rakentaa myös siten, että on vain yksi lainassa olevien tuotteiden varasto, jolloin tarvitaan asiakas- ja varastomies-tiedot:
+
+![Yksi varastopaikka lainassa oleville tavaroille](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/ERUserIsClient.png)
