@@ -13,8 +13,9 @@ Varastotyöntekijä | Varastoinventaario | Syksy 2022
 Varastotyöntekijä | Tavarakuvaston ylläpito | Kevät 2022
 Opintosihteeri | Opiskelijakortin tulostus | Kevät 2022
 Opiskelija | Lainauskuitin tulostus | Kevät 2022, sähköinen syksy 2022
-Opiskelija | Palautuskuitn tulostus | Kevät 2022, sähköinen syksy 2022
+Opiskelija | Palautuskuitin tulostus | Kevät 2022, sähköinen syksy 2022
 Taloushallinto | Kalustoluettelo | Syksy 2022
+Kaikki | Tuotehaku | Varastomies kevät, muut syksy 2022
 
 # Transaktiot
 Varastokirjanpitoon liittyvät tapahtumat ovat aina kaksivaiheisia: jokaisessa varastotaphtumassa on lähde- ja kohdevarasto, joiden saldoja tapahtuma muuttaa. Varastot määritellään seuraavasti:
