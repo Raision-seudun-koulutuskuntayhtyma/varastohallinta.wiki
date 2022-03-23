@@ -32,8 +32,8 @@ while (video_stream.isOpened()):
         # Resize the frame for database use using cubic interpolation
         frame = cv2.resize(frame, (picture_width, picture_height), fx = 0, fy = 0, interpolation = cv2.INTER_CUBIC)
  
-    # Display the video frame
-    cv2.imshow('Video stream', frame)
+        # Display the video frame
+        cv2.imshow('Video stream', frame)
      
     # Define key stroke s as the save and exit from video streaming 
     if cv2.waitKey(25) & 0xFF == ord('s'):
