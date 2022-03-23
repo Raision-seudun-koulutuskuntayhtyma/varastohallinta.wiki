@@ -2,7 +2,7 @@
 Seuraavassa koodikatkelmassa on esimerkki siitä, miten Web-kameran kuvasta voidaan tuottaa kuvatiedosto työkalukuvan tallentamiseksi tietokantaan jpg-kuvana.
 
 ```Python
- CREATE A STILL PRODUCT IMAGE FROM WEBCAM STREAM
+# CREATE A STILL PRODUCT IMAGE FROM WEBCAM STREAM
 # -----------------------------------------------
 
 # LIBRARIES AND MODULES
