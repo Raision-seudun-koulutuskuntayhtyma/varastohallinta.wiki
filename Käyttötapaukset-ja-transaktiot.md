@@ -20,13 +20,16 @@ Kaikki | Tuotehaku | Varastomies kevät, muut syksy 2022
 # Transaktiot
 Varastokirjanpitoon liittyvät tapahtumat ovat aina kaksivaiheisia: jokaisessa varastotaphtumassa on lähde- ja kohdevarasto, joiden saldoja tapahtuma muuttaa. Varastot määritellään seuraavasti:
 
-1. Ostot: Uudet harnkitut tavarat tulevat tästä varastosta
+1. Ostot: Uudet hankitut tavarat tulevat tästä varastosta
 2. Vanha kalusto: Fyysisissä varastoissa olevat vanhat työkalut ja tarvikkeet tulevat tästä varastosta
 3. Työkaluvarasto: Varastokirjanpitoon tuodut työkalut
 4. Tarvikevarasto: Varastokirjanpitoon kirjatut tarvikkeet tai kemikaliotuotteet
-5. Opiskelija:Jokainen opiskelija on varasto, johon lainattu työkalu kirjataan
-6. Käyttö: Käyttöön otetut tarvikkeet ja kemikaliotuotteet poistuvat varastosta tätä kauta
-7. Poistettu: Rikkoutuneet tai muusta syystä varastoista poistetut tavart kirjataan tähän varastoon
+5. Opiskelija: Jokainen opiskelija on varasto, johon lainattu työkalu kirjataan
+6. Käyttö: Käyttöön otetut tarvikkeet ja kemikaliotuotteet poistuvat varastosta tätä kautta
+7. Poistettu: Rikkoutuneet tai muusta syystä varastoista poistetut tavarat kirjataan tähän varastoon
+
+## Esimerkkejä varastotapahtumista
+Seuraavassa taulukossa on esimerkkejä Kone- ja tuotantotekniikan 
 
 ![Käyttäjät ovat myös varastopaikkoja](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/blob/main/docs/pictures/ERUserIsClient.png)
 
@@ -45,8 +48,9 @@ Transaktion lisätiedot
 * suunniteltu palautuspäivä (oletus kuluva päivä)
 
 ## Esimerkki transaktiosta
+Seuraavassa taulukossa on esimerkkejä Kone- ja tuotantotekniikan (KoTu)
 
-Seuraavassa koodikatkelmassa on esimekki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun kun tietokantana on **PostgreSQL**
+Seuraavassa koodikatkelmassa on esimerkki varastotapahtuman kirjaamisesta varastotapahtuma-tauluun kun tietokantana on **PostgreSQL**
 
 ``` sql
 -- VARASTOTAPAHTUMAN LISÄÄMINEN 
@@ -69,7 +73,7 @@ END $$;
 ```
 Arkistotunnuksen avulla transaktion molemmat tietueen lisäämiset yhdistetään toisiinsa. Arkistotunnusta tarvitaan myös sähköisten kuittien luomisessa. Tämä tekee palautuskuittien väärentämisestä lähes mahdotonta. Arkistotunnukseen tietotyyppi PostgreSQL-esimerkissä on `UUID`. Se on maailman laajuisesti yksilöllinen tunnus (Universally Unique Identifier). Microsoft SQL Server käyttää vastaavaa tunnistetta, josta käytetään lyhennettä GUID (Globally Unique Identifier). PostgreSQL tarjoaa useita vaihtoehtoisia tapoja luoda näitä tunnisteita. Ne luodaan jonkin UUID-funktion avulla. Funktioiden käyttäminen edellyttää UUID-laajennuksen asentamista `CREATE EXTENSION "uuid-ossp"`.
 
-Postgresql tukee versiosta 11 alkaen proseduuraja, joissa voi käyttää tapahtumankäsittelykomentoja. Niitä käyttäen voidaan luoda esim. seuraava proseduuri hoitamaan varastosiirtoja:
+PostgreSQL tukee versiosta 11 alkaen proseduureja, joissa voi käyttää tapahtumankäsittelykomentoja. Niitä käyttäen voidaan luoda esim. seuraava proseduuri hoitamaan varastosiirtoja:
 
 ```sql
 
