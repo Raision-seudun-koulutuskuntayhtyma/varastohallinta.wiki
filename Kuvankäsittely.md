@@ -20,7 +20,7 @@ picture_height = 300
 # Creating a VideoCapture object for the wideo stream from the first Web camera ie unit 0
 video_stream = cv2.VideoCapture(0)
  
-# Loop until iterruptd by keystroke s -> save
+# Loop until iterrupted by keystroke s -> save
 while (video_stream.isOpened()):
 
     # Capture the stream frame by frame, read() fuction returns true if reading is successfull and a wideo frame
