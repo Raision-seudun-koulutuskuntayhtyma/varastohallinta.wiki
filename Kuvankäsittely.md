@@ -10,7 +10,7 @@ Seuraavassa koodikatkelmassa on esimerkki siitä, miten Web-kameran kuvasta void
 # OpenCV for image and video manipulatation
 import cv2
 
-# NumPy for array and matrice operations
+# NumPy for array and matrix operations
 import numpy
 
 # Dimensions for the video window and the still image
