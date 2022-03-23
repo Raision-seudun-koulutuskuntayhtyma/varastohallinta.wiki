@@ -67,6 +67,8 @@ BEGIN
 END $$;
 
 ```
+Arkistotunnuksen avulla transaktion molemmat tietueen lisäämiset yhdistetään toisiinsa. Arkistotunnukseen tietotyyppi PostgreSQL-esimerkissä on `UUID`. Se on maailman laajuisesti yksilöllinen tunnus (Universally Unique Identifier). Microsoft SQL Server käyttää vastaavaa tunnistetta, josta käytetään lyhennettä GUID (Globally Unique Identifier). PostgreSQL tarjoaa useita vaihtoehtoisia tapoja luoda näitä tunnisteita. Ne luodaan jonkin UUID-funktion avulla. Funktioiden käyttäminen edellyttää UUID-laajennuksen asentamista `CREATE EXTENSION "uuid-ossp"`.
+
 Postgresql tukee versiosta 11 alkaen proseduuraja, joissa voi käyttää tapahtumankäsittelykomentoja. Niitä käyttäen voidaan luoda esim. seuraava proseduuri hoitamaan varastosiirtoja:
 
 ```sql
