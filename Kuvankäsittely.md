@@ -58,6 +58,6 @@ while True:
 # Closes all open video or still image windows
 cv2.destroyAllWindows()
 ```
-Koodikatkelmassa on käytetty näppäimistön lukemiseen `cv2.waitkey`-funktiota sille annetaan parametrina aika, jonka sisällä näppäintä on painettava. Aika on millisekunteja. 25 ms on 0,025 s. Luetun näppäimen **ASCII**-koodin lukemiseen suositellaan käyttäväksi bittimaskia. ´0xFF` on 8 1-bitin muodostama maski, joka yhdistetään funktion lukemaan näppäinarvoon biteittäin `JA` (`AND`) operaattorin avulla. Sen symbolina on `&`-merkki. Kirjaimen ASCII-arvo saadaan selville `ord`-funktion avulla.
+Koodikatkelmassa on käytetty näppäimistön lukemiseen `cv2.waitkey`-funktiota sille annetaan parametrina aika, jonka sisällä näppäintä on painettava. Aika on millisekunteja. 25 ms on 0,025 s. Luetun näppäimen **ASCII**-koodin lukemiseen suositellaan käyttäväksi bittimaskia. `0xFF` on 8:n 1-bitin muodostama maski, joka yhdistetään funktion lukemaan näppäinkoodin arvoon biteittäin `JA` (`AND`) operaattorin avulla. Sen symbolina on `&`-merkki. Kirjaimen ASCII-arvo saadaan selville `ord`-funktion avulla.
 
 Videon kuvakehys (frame) on helpointa tallentaa `jpg`-muotoon, koska siinä on sama määrä kanavia kuin Web-kameran kuvavirrassa.
