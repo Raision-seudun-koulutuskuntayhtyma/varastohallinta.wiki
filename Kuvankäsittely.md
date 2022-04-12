@@ -67,10 +67,10 @@ Jos web-kameran kuva n√§kyy ainoastaan 640 x 480 -koossa, kamera-ajuri ei ole t√
 
 ```python
 # Create video capture object with predefined dimensions using CAP_DSOW parameter
-video_stream = cv2.VideoCapture(0,cv2.CAP_DSHOW)
+video_stream = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 
 # Set desired (real) with and height
-Video_stream.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+video_stream.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
 video_stream.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
 
 ```
