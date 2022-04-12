@@ -62,5 +62,19 @@ Koodikatkelmassa on käytetty näppäimistön lukemiseen `cv2.waitkey`-funktiota
 
 Videon kuvakehys (frame) on helpointa tallentaa `jpg`-muotoon, koska siinä on sama määrä kanavia kuin Web-kameran kuvavirrassa.
 
+## Väärä kuvakoko
+Jos web-kameran kuva näkyy ainoastaan 640 x 480 -koossa, kamera-ajuri ei ole täysin toimiva openCV:n kanssa. Tällöin on kerrottava haluttu resoluutio:
+
+```python
+# Create video capture object with predefined dimensions using CAP_DSOW parameter
+video_stream = cv2.VideoCapture(0,cv2.CAP_DSHOW)
+
+# Set desired (real) with and height
+Video_stream.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+video_stream.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+
+```
+
 ## Jatkokehitys
 Edelliseen koodin voisi vielä lisätä kehyksen, joka näkyy videokuvan päällä ja jonka sisään työkalun on tultava ennen still-kuvan ottamista.
+
