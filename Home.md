@@ -20,6 +20,8 @@ Yksinkertaisin valinta viivakoodiksi olisi 3/9-koodi. Koodi 128 tarjoaa kehittyn
 
 Internetistä löytyy joukko sivustoja, joiden avulla voi luoda ja tulostaa viivakoodeja. [Tästä pääsee yhteen sivustoista.](https://barcode.tec-it.com/)
 
+> :warning: Valmiissa Python-kirjastossa ei ole noudatettu hyvää ohjelmointitapaa ulkoisten kirjastojen latauksen suhteen. Tästä syystä koodin muuttaminen exe-tiedostoksi ei suoraan onnistu. Siitä syystä kannattaa käyttää omaa kirjastoa viivakoodin tuottamiseen. Esim. meidän oma kirjastomme [Code 128 viivakoodi](https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools/blob/main/code128Bcode.py)
+
 ## Tietoa etäluettavista Mifare-tunnisteista
 Projektia varten hankittiin lähietäisyydeltä luettavia kortteja. Niitä voidaan lukea joko erillisellä RFID-lukulaitteella tai kännykän NFC-sirun (Near Field Communication) avulla. Korteissa käytetään Mifaren Classic piiriä, jonka tallennuskapasiteetti on 1 kB. [lisätietoja Wikipediasta](https://en.wikipedia.org/wiki/MIFARE).
 
