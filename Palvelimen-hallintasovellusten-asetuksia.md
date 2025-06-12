@@ -1,14 +1,19 @@
 # Pääkäyttötyökalut
-Debian-pohjaista palvelinta voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **Putty**-pääteohjelmistoa ja PostgreSQL-palvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella.
+Debian-pohjaista palvelinta voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **PuTTY**-pääteohjelmistoa ja PostgreSQL-tietokantapalvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella.
 
 ## SSH-yhteys
-Putty-ohjelmassa asetukset on tallennettu `varasto` nimiseen istuntoon (session). Isäntäkoneen nimi on `varasto.raseko.fi`ja porttinan on oletusportti `22` ja yhteystyyppinä `ssh`. SSH-asetuksiin kuuluva avain määritellään `Connection - SSH - Auth -Credentials - Private key file for authentication`. OpenSSH:lla luotu avainpari on muutettava **PuttyGen**-ohjelmalla Putty:n tukemaan muotoon.
+PuTTY-ohjelmassa asetukset on tallennettu `varasto` nimiseen istuntoon (session). Isäntäkoneen nimi on `varasto.raseko.fi`ja porttina on oletusportti `22` ja yhteystyyppinä `ssh`. SSH-asetuksiin kuuluva avain määritellään `Connection - SSH - Auth -Credentials - Private key file for authentication`. OpenSSH:lla luotu avainpari on muutettava **PuttyGen**-ohjelmalla Putty:n tukemaan muotoon.
+
+### Avaimen generointi
+Avaimen voi generoida esim. `Git Bash`-terminaalissa komennolla `ssh-keygen -t ed25519 -C "etunimi.sukunimi@raseko.fi"`
+Tämä luo OpenSSH-avainparin. Ne ladataan Putty-yhteyksiä varten `PuttyGen`-ohjelmaan joka luo niistä PuTTY-yhteensopivan version. Lataus tapahtuu `Load`-painikkeella. Jotta OpenSSH-avaimet näkyvät tiedostosuodattimeksi pitää valita kaikki tiedostot (All files).
+
 
 ### SSH-tunnelointi
 Tunneli määritellään Putty:n asetuksissa  `Connection - SSH - Tunnels`. Tunneliksi määritellään paikallisen portin `5432` ohjaus osoitteeseen `varasto.raseko.fi:5432`, joka luo SSH Portforwarding määrityksen `L5432 varasto.raseko.fi:5432`. Määritykset tallennetaan muutosten jälkeen istuntoasetuksiin `Session` painikkeella `Save`.
 
 ## PGAdmin 4
-Hallintasovellukseen luodaan uusi palvelin. `Connectio`-välilehdelle määritellään palvelimeksi `localhost` ja porttinumeroksi `5432`. `SSH Tunnel`-välilehdelle syötetään tarvittavat tiedot:
+Hallintasovellukseen luodaan uusi palvelin. `Connection`-välilehdelle määritellään palvelimeksi `localhost` ja porttinumeroksi `5432`. `SSH Tunnel`-välilehdelle syötetään tarvittavat tiedot:
 * Use SSH Tunneling -asetus päälle
 * Tunnel host: `varasto.raseko.fi`
 * Tunnel port: `22`
