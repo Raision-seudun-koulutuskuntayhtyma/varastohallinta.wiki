@@ -37,7 +37,7 @@ SSH-sivulle syötetään seuraavat tiedot:
 * Port: `22`
 * User Name: `root`
 * Authentication Method: `Public Key`
-* Private Key: PuttyGen-versio (`.ppk`-tiedosto)
+* Private Key: PuttyGen-versio yksityisavaimesta (`.ppk`-tiedosto)
 * Passphrase: Yksityisavaimeen liitetty tunnuslause
 
 
