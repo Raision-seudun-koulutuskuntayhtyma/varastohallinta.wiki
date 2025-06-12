@@ -1,5 +1,5 @@
 # Pääkäyttötyökalut
-Debian-pohjaista palvelinta voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **PuTTY**-pääteohjelmistoa ja PostgreSQL-tietokantapalvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella.
+Debian-pohjaista palvelinta voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **PuTTY**-pääteohjelmistoa ja PostgreSQL-tietokantapalvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella. Ne on asennettu Vainion työasemalle ja tunnukset ja salasanat löytyvät työpisteen arkistokaapista.
 
 ## SSH-yhteys
 PuTTY-ohjelmassa asetukset on tallennettu `varasto` nimiseen istuntoon (session). Isäntäkoneen nimi on `varasto.raseko.fi`ja porttina on oletusportti `22` ja yhteystyyppinä `ssh`. SSH-asetuksiin kuuluva avain määritellään `Connection - SSH - Auth -Credentials - Private key file for authentication`. OpenSSH:lla luotu avainpari on muutettava **PuttyGen**-ohjelmalla Putty:n tukemaan muotoon.
@@ -7,6 +7,13 @@ PuTTY-ohjelmassa asetukset on tallennettu `varasto` nimiseen istuntoon (session)
 ### Avaimen generointi
 Avaimen voi generoida esim. `Git Bash`-terminaalissa komennolla `ssh-keygen -t ed25519 -C "etunimi.sukunimi@raseko.fi"`
 Tämä luo OpenSSH-avainparin. Ne ladataan Putty-yhteyksiä varten `PuttyGen`-ohjelmaan joka luo niistä PuTTY-yhteensopivan version. Lataus tapahtuu `Load`-painikkeella. Jotta OpenSSH-avaimet näkyvät tiedostosuodattimeksi pitää valita kaikki tiedostot (All files).
+
+> Avainta käytetään SSH-yhteyksissä palveimen `root`-tunnuksella, ei avaimen metatidoissa olevalla henkilön nimellä. Avaimet löytyvät varmuuskopioituina tikulta Vainion kaapista. OpenSSH-avaimet ovat:
+* `id_ed25519` yksityisavain
+* `id_ed25519.pub` julkinen avain
+* `varasto.ppk` puTTY-yhteensopiva yksityisavain
+* `passpharase.txt` yksityisavaimen käyttöön tarvittava tunnuslause
+* `pgadminpw.txt` tietokantapalvelimen pääkäyttäjän salasanan sisältävä tiedosto
 
 
 ### SSH-tunnelointi
