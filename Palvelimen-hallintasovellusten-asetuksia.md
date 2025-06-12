@@ -13,7 +13,9 @@ Tämä luo OpenSSH-avainparin. Ne ladataan Putty-yhteyksiä varten `PuttyGen`-oh
 Tunneli määritellään Putty:n asetuksissa  `Connection - SSH - Tunnels`. Tunneliksi määritellään paikallisen portin `5432` ohjaus osoitteeseen `varasto.raseko.fi:5432`, joka luo SSH Portforwarding määrityksen `L5432 varasto.raseko.fi:5432`. Määritykset tallennetaan muutosten jälkeen istuntoasetuksiin `Session` painikkeella `Save`.
 
 ## PGAdmin 4
-Hallintasovellukseen luodaan uusi palvelin. `Connection`-välilehdelle määritellään palvelimeksi `localhost` ja porttinumeroksi `5432`. `SSH Tunnel`-välilehdelle syötetään tarvittavat tiedot:
+Hallintasovellukseen luodaan uusi palvelin. `Connection`-välilehdelle määritellään palvelimeksi `localhost` ja porttinumeroksi `5432`. Lisäksi annetaan hallintatietokannan nimi `postgres`, pääkäyttäjän tunnus `postgres` ja sille määritelty salasana.
+
+`SSH Tunnel`-välilehdelle syötetään tarvittavat tiedot:
 * Use SSH Tunneling -asetus päälle
 * Tunnel host: `varasto.raseko.fi`
 * Tunnel port: `22`
@@ -24,6 +26,19 @@ Hallintasovellukseen luodaan uusi palvelin. `Connection`-välilehdelle määrite
 ## DBeaver
 Palvelimen yhteysasetuksien `Connection Seetings - Main`-sivulle määritellään palvelimen tiedot:
 * Host: `localhost`
-* Port: `5432
+* Port: `5432`
+* Database: `postgres`, `Show all databases`
+* Authentication: `Databse Native`
+* Username : `postgres` 
+* Password: postgres-tunnuksen salasana
+
+SSH-sivulle syötetään seuraavat tiedot:
+* Host/IP: `varasto.raseko.fi`
+* Port: `22`
+* User Name: `root`
+* Authentication Method: `Public Key`
+* Private Key: PuttyGen-versio (`.ppk`-tiedosto)
+* Passphrase: Yksityisavaimeen liitetty tunnuslause
+
 
 
