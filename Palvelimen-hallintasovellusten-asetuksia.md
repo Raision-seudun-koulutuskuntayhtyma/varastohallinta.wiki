@@ -1,5 +1,5 @@
 # Pääkäyttötyökalut
-Debian-pohjaista palvelinta voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **PuTTY**-pääteohjelmistoa ja PostgreSQL-tietokantapalvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella. Ne on asennettu Vainion työasemalle ja tunnukset ja salasanat löytyvät työpisteen arkistokaapista.
+Debian-pohjaista palvelinta, johon sovellus on asennettu, voidaan hallita SSH-yhteydellä. Linux-pääkäyttöä varten voidaan käyttää **PuTTY**-pääteohjelmistoa ja PostgreSQL-tietokantapalvelinta voidaan pääkäyttää **PGAdmin**-ohjelmalla sekä **DBeaver**-sovelluksella. Ne on asennettu Vainion työasemalle ja tunnukset ja salasanat löytyvät työpisteen arkistokaapista.
 
 ## SSH-yhteys
 PuTTY-ohjelmassa asetukset on tallennettu `varasto` nimiseen istuntoon (session). Isäntäkoneen nimi on `varasto.raseko.fi`ja porttina on oletusportti `22` ja yhteystyyppinä `ssh`. SSH-asetuksiin kuuluva avain määritellään `Connection - SSH - Auth -Credentials - Private key file for authentication`. OpenSSH:lla luotu avainpari on muutettava **PuttyGen**-ohjelmalla Putty:n tukemaan muotoon.
