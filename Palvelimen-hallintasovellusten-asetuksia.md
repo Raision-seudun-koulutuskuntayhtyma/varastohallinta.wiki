@@ -12,7 +12,7 @@ Tämä luo OpenSSH-avainparin. Ne ladataan Putty-yhteyksiä varten `PuttyGen`-oh
 * palvelimen konfiguraatioon liitetty julkinen avain on tiedostossa `OpenSSH-avaimet.txt`
 * `mikavuusinpublic` julkinen avain
 * `mikavuusin.ppk` puTTY-yhteensopiva yksityisavain
-* `OpenSSH-avaimet.txt`-tiedostoon on tallennettu yksityisavaimen käyttöön tarvittava tunnuslause
+* `OpenSSH-avaimet.txt`-tiedostoon on tallennettu yksityisavaimen käyttöön tarvittava tunnuslause (pass phrase), sekä tietokantapalvelimen pääkäyttäjän salasana
 * `pgadminpw.txt` tietokantapalvelimen pääkäyttäjän salasanan sisältävä tiedosto
 
 
