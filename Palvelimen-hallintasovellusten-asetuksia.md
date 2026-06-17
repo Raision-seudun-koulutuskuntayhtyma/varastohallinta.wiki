@@ -9,10 +9,10 @@ Avaimen voi generoida esim. `Git Bash`-terminaalissa komennolla `ssh-keygen -t e
 Tämä luo OpenSSH-avainparin. Ne ladataan Putty-yhteyksiä varten `PuttyGen`-ohjelmaan joka luo niistä PuTTY-yhteensopivan version. Lataus tapahtuu `Load`-painikkeella. Jotta OpenSSH-avaimet näkyvät tiedostosuodattimeksi pitää valita kaikki tiedostot (All files).
 
 > Avainta käytetään SSH-yhteyksissä palveimen `root`-tunnuksella, ei avaimen metatidoissa olevalla henkilön nimellä. Avaimet löytyvät varmuuskopioituina tikulta Vainion kaapista. OpenSSH-avaimet ovat:
-* `id_ed25519` yksityisavain
-* `id_ed25519.pub` julkinen avain
-* `varasto.ppk` puTTY-yhteensopiva yksityisavain
-* `passpharase.txt` yksityisavaimen käyttöön tarvittava tunnuslause
+* palvelimen konfiguraatioon liitetty julkinen avain on tiedostossa `OpenSSH-avaimet.txt`
+* `mikavuusinpublic` julkinen avain
+* `mikavuusin.ppk` puTTY-yhteensopiva yksityisavain
+* `OpenSSH-avaimet.txt`-tiedostoon on tallennettu yksityisavaimen käyttöön tarvittava tunnuslause
 * `pgadminpw.txt` tietokantapalvelimen pääkäyttäjän salasanan sisältävä tiedosto
 
 
